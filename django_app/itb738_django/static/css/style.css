@@ -1,0 +1,94 @@
+/* ===== GENERAL PAGE LAYOUT ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4f46e5, #3b82f6);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+/* ===== CONTAINER / BOX DESIGN ===== */
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    width: 350px;
+    text-align: center;
+    color: white;
+}
+
+/* ===== HEADINGS ===== */
+h1, h2, h3 {
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+/* ===== FORMS ===== */
+label {
+    color: #e5e7eb;
+    display: block;
+    text-align: left;
+    margin: 10px 0 5px;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+/* ===== BUTTONS ===== */
+button, .btn {
+    width: 100%;
+    background: #facc15;
+    color: black;
+    font-weight: bold;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+button:hover, .btn:hover {
+    background: #eab308;
+}
+
+/* ===== LINKS ===== */
+a {
+    color: #fde047;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== REGISTER / LOGIN TEXT BELOW FORM ===== */
+.register-text, .login-text {
+    margin-top: 15px;
+    color: #f3f4f6;
+    font-size: 14px;
+}
+
+/* ===== HOME PAGE CONTENT ===== */
+.home {
+    text-align: center;
+}
+
+.home h1 {
+    margin-bottom: 15px;
+}
+
+.home p {
+    color: #e5e7eb;
+    font-size: 16px;
+}
