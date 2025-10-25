@@ -1,6 +1,5 @@
-<img width="1470" height="920" alt="Screenshot 2025-10-25 at 9 45 08 PM" src="https://github.com/user-attachments/assets/4539e1ed-a3c9-48fc-a2d8-c6fbfbf2e685" />
-<img width="1470" height="920" alt="Screenshot 2025-10-25 at 9 45 22 PM" src="https://github.com/user-attachments/assets/cb460f30-9464-4977-a766-3d6fefcd4523" />
-<img width="1444" height="827" alt="Screenshot 2025-10-25 at 9 45 29 PM" src="https://github.com/user-attachments/assets/06d264dc-4d4b-4e88-ad54-10ed40fef4f1" />
+<img width="940" height="400" alt="image" src="https://github.com/user-attachments/assets/527e138c-baf9-456b-be57-2ddee188078a" />
+<img width="940" height="454" alt="image" src="https://github.com/user-attachments/assets/54c4f93c-39e0-4e0e-a1b8-118898e6132d" />
 
 DevOps_Assignment/
 ├── terraform/           # Infrastructure as Code
@@ -70,7 +69,7 @@ docker stack deploy -c docker/docker-compose.yml myapp
 
 - **Django Admin**: Username: admin, Password: admin
 - **PostgreSQL**: Username: postgres, Password: postgres_password
-- **Test User**: Username: ITA745, Password: 2022PE0366
+- **Test User**: Username: ITB738, Password: 2022PE0503
 
 ### Infrastructure
 
